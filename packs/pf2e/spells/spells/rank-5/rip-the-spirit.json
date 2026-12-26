@@ -49,8 +49,7 @@
                 "sort": 3,
                 "system": {
                     "area": {
-                        "areaType": "emanation",
-                        "type": "burst",
+                        "type": "emanation",
                         "value": "30"
                     },
                     "damage": {

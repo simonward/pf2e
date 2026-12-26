@@ -41,7 +41,6 @@
             "levels": {
                 "10": {
                     "area": {
-                        "areaType": "burst",
                         "type": "burst",
                         "value": 1320
                     },
